@@ -1,0 +1,37 @@
+[
+  {
+    "model": "word",
+    "fields": {
+      "target_word": "Peace",
+      "translate_word": "Мир"
+    }
+  },
+  {
+    "model": "word",
+    "fields": {
+      "target_word": "Green",
+      "translate_word": "Зелёный"
+    }
+  },
+  {
+    "model": "word",
+    "fields": {
+      "target_word": "White",
+      "translate_word": "Белый"
+    }
+  },
+  {
+    "model": "word",
+    "fields": {
+      "target_word": "Hello",
+      "translate_word": "Привет"
+    }
+  },
+  {
+    "model": "word",
+    "fields": {
+      "target_word": "Car",
+      "translate_word": "Машина"
+    }
+  }
+]
